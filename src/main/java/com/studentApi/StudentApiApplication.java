@@ -1,4 +1,4 @@
-package com.student.studentapi;
+package com.studentApi;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
